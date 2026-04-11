@@ -18,7 +18,7 @@ The app is backed by a PostgreSQL database with four tables and full CRUD suppor
 
 ## ERD
 
-![ERD]("F1 Circuit Planner ERD.png")
+![ERD](https://github.com/AnLe1504/F1-Circuit-Journal-and-Travel-Planner/blob/main/F1%20Circuit%20Planner%20ERD.png)
 
 ---
 
