@@ -18,7 +18,7 @@ The app is backed by a PostgreSQL database with four tables and full CRUD suppor
 
 ## ERD
 
-![ERD](erd.png)
+![ERD](F1 Circuit Planner ERD.png)
 
 ---
 
